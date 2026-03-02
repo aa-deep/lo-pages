@@ -1,0 +1,2 @@
+# lo-pages
+Romantic page
